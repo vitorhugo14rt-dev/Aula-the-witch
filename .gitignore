@@ -1,0 +1,50 @@
+# =========================================================================
+# Unity Generated Files (Pastas geradas pelo editor que não devem subir)
+# =========================================================================
+[Library]/
+[Temp]/
+[Obj]/
+[Build]/
+[Builds]/
+[Logs]/
+[UserSettings]/
+MemoryCaptures/
+Recording/
+
+# =========================================================================
+# Asset Store & Pacotes (Evita duplicar downloads grandes)
+# =========================================================================
+# Se você usa pacotes locais, comente a linha abaixo colocando um # na frente
+/[As]sets/AssetStoreTools*
+
+# =========================================================================
+# Visual Studio / VS Code / Rider (Arquivos de solução e cache das IDEs)
+# =========================================================================
+# Arquivos de projeto (.sln, .csproj) que a Unity recria sozinha
+/*.csproj
+/*.unityproj
+/*.sln
+/*.suo
+/*.tmp
+/*.user
+/*.userprefs
+/*.pidb
+/*.booproj
+/*.svd
+/*.pdb
+/*.opendb
+/*.VC.db
+
+# Pastas de crash e diagnósticos do VS
+BuiltinPackages/
+.vs/
+.gradle/
+ExportedObj/
+.idea/
+.vs-code/
+
+# =========================================================================
+# Arquivos do Sistema Operacional (Windows / macOS)
+# =========================================================================
+.DS_Store
+Thumbs.db
